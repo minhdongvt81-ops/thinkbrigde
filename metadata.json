@@ -1,0 +1,8 @@
+{
+  "name": "ThinkBridge Portal",
+  "description": "Nền tảng gia sư AI định hướng tư duy học đường - Hỏi AI thông minh, tự nghĩ trước khi xem đáp án.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
